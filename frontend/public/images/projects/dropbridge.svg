@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070a1c"/>
+      <stop offset="100%" stop-color="#171238"/>
+    </linearGradient>
+    <linearGradient id="tunnel" x1="210" y1="260" x2="590" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="24" fill="url(#bg3)"/>
+  <!-- Signaling Server -->
+  <rect x="315" y="54" width="170" height="66" rx="14" fill="#131a3a" stroke="#a855f7" stroke-width="2"/>
+  <text x="400" y="84" text-anchor="middle" fill="#f3e8ff" font-family="sans-serif" font-size="14" font-weight="700">Node.js Signaling</text>
+  <text x="400" y="104" text-anchor="middle" fill="#c084fc" font-family="monospace" font-size="11">SDP / ICE Handshake</text>
+  <!-- Signaling lines -->
+  <path d="M335 120 L185 215" stroke="#a855f7" stroke-width="2" stroke-dasharray="6 6" opacity="0.6"/>
+  <path d="M465 120 L615 215" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 6" opacity="0.6"/>
+  <!-- Peer A -->
+  <rect x="75" y="215" width="175" height="145" rx="18" fill="#0f172a" stroke="#a855f7" stroke-width="2.5"/>
+  <text x="162" y="268" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="18" font-weight="700">Peer A</text>
+  <text x="162" y="294" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="12">Browser Client</text>
+  <rect x="112" y="316" width="100" height="24" rx="12" fill="#a855f7" fill-opacity="0.2"/>
+  <text x="162" y="332" text-anchor="middle" fill="#e9d5ff" font-family="monospace" font-size="11">SENDER</text>
+  <!-- Peer B -->
+  <rect x="550" y="215" width="175" height="145" rx="18" fill="#0f172a" stroke="#22d3ee" stroke-width="2.5"/>
+  <text x="637" y="268" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="18" font-weight="700">Peer B</text>
+  <text x="637" y="294" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="12">Browser Client</text>
+  <rect x="587" y="316" width="100" height="24" rx="12" fill="#06b6d4" fill-opacity="0.2"/>
+  <text x="637" y="332" text-anchor="middle" fill="#a5f3fc" font-family="monospace" font-size="11">RECEIVER</text>
+  <!-- WebRTC Direct Encrypted Channel -->
+  <rect x="265" y="254" width="270" height="58" rx="29" fill="#09132c" stroke="url(#tunnel)" stroke-width="3.5"/>
+  <text x="400" y="280" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="700">WebRTC DataChannel</text>
+  <text x="400" y="298" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="11">DTLS Encrypted P2P Stream</text>
+  <!-- Footer -->
+  <text x="400" y="425" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="13">Zero Centralized Cloud Storage  •  Direct Browser Transfer</text>
+</svg>

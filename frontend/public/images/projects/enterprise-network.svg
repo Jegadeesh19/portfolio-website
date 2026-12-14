@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050919"/>
+      <stop offset="100%" stop-color="#11183b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="24" fill="url(#bg2)"/>
+  <!-- Layer Labels -->
+  <text x="38" y="92" fill="#818cf8" font-family="monospace" font-size="13" font-weight="600">CORE LAYER</text>
+  <text x="38" y="232" fill="#38bdf8" font-family="monospace" font-size="13" font-weight="600">DISTRIBUTION</text>
+  <text x="38" y="372" fill="#2dd4bf" font-family="monospace" font-size="13" font-weight="600">ACCESS / VLANS</text>
+  <!-- Links -->
+  <g stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2.5">
+    <line x1="330" y1="90" x2="470" y2="90"/>
+    <line x1="330" y1="90" x2="260" y2="225"/>
+    <line x1="330" y1="90" x2="540" y2="225"/>
+    <line x1="470" y1="90" x2="260" y2="225"/>
+    <line x1="470" y1="90" x2="540" y2="225"/>
+    <line x1="260" y1="225" x2="180" y2="365"/>
+    <line x1="260" y1="225" x2="340" y2="365"/>
+    <line x1="540" y1="225" x2="460" y2="365"/>
+    <line x1="540" y1="225" x2="620" y2="365"/>
+  </g>
+  <!-- Core Routers -->
+  <rect x="285" y="58" width="90" height="60" rx="14" fill="#1e1b4b" stroke="#818cf8" stroke-width="2.5"/>
+  <text x="330" y="93" text-anchor="middle" fill="#e0e7ff" font-family="monospace" font-size="13" font-weight="700">CORE-R1</text>
+  <rect x="425" y="58" width="90" height="60" rx="14" fill="#1e1b4b" stroke="#818cf8" stroke-width="2.5"/>
+  <text x="470" y="93" text-anchor="middle" fill="#e0e7ff" font-family="monospace" font-size="13" font-weight="700">CORE-R2</text>
+  <!-- Dist Switches -->
+  <rect x="205" y="196" width="110" height="56" rx="12" fill="#0c2647" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="260" y="229" text-anchor="middle" fill="#e0f2fe" font-family="monospace" font-size="12" font-weight="700">DIST-SW1</text>
+  <rect x="485" y="196" width="110" height="56" rx="12" fill="#0c2647" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="540" y="229" text-anchor="middle" fill="#e0f2fe" font-family="monospace" font-size="12" font-weight="700">DIST-SW2</text>
+  <!-- Access Switches / VLANs -->
+  <rect x="132" y="340" width="96" height="54" rx="10" fill="#0d2f3b" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="180" y="372" text-anchor="middle" fill="#ccfbf1" font-family="monospace" font-size="11">VLAN 10/20</text>
+  <rect x="292" y="340" width="96" height="54" rx="10" fill="#0d2f3b" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="340" y="372" text-anchor="middle" fill="#ccfbf1" font-family="monospace" font-size="11">VLAN 30/40</text>
+  <rect x="412" y="340" width="96" height="54" rx="10" fill="#0d2f3b" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="460" y="372" text-anchor="middle" fill="#ccfbf1" font-family="monospace" font-size="11">VLAN 50/60</text>
+  <rect x="572" y="340" width="96" height="54" rx="10" fill="#0d2f3b" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="620" y="372" text-anchor="middle" fill="#ccfbf1" font-family="monospace" font-size="11">DNS / DHCP</text>
+  <!-- Footer badge -->
+  <rect x="235" y="422" width="330" height="34" rx="17" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.35"/>
+  <text x="400" y="444" text-anchor="middle" fill="#bae6fd" font-family="monospace" font-size="12">OSPF Area 0  |  6 Department VLANs</text>
+</svg>

@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #030712;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #050918;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #6366f1, #06b6d4);
+    border-radius: 9999px;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-slate-900/55 backdrop-blur-xl border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.35)];
+  }
+
+  .glass-card {
+    @apply bg-[#0b1228]/70 backdrop-blur-xl border border-white/10 transition-all duration-300;
+  }
+
+  .glass-card-hover {
+    @apply hover:border-cyan-400/40 hover:shadow-[0_0_35px_rgba(34,211,238,0.12)] hover:-translate-y-1;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-purple-400 via-blue-400 to-cyan-300 bg-clip-text text-transparent;
+  }
+
+  .btn-gradient {
+    @apply bg-gradient-to-r from-purple-600 via-blue-600 to-cyan-500 text-white font-semibold shadow-lg shadow-blue-600/25 hover:shadow-cyan-500/35 hover:brightness-110 active:scale-[0.98] transition-all duration-200;
+  }
+}
+
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
